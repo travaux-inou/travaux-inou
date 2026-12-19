@@ -1,0 +1,21 @@
+# Sauvegardes locales (versions précédentes de index.html)
+backups/
+*.backup.html
+
+# Médias sources lourds — seuls les fichiers optimisés à la racine sont publiés
+assets-source/
+
+# Fichiers temporaires et captures de test
+*.tmp
+*~
+*.log
+test*.html
+dom-*.html
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
