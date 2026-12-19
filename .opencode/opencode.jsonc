@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Pack OpenCode du projet Travaux-Inou.
+  // Aucun modèle ni agent par défaut forcé : les agents héritent du modèle de la session.
+  // Les instructions projet vivent dans AGENTS.md (racine, chargé automatiquement).
+  "permissions": [
+    {
+      "action": "shell",
+      "resource": "git push *",
+      "effect": "ask"
+    }
+  ]
+}
