@@ -3,7 +3,9 @@ backups/
 *.backup.html
 
 # Médias sources lourds — seuls les fichiers optimisés à la racine sont publiés
-assets-source/
+# Exception : hero-chantier.png est publié (source de la photo hero du site)
+assets-source/*
+!assets-source/hero-chantier.png
 
 # Fichiers temporaires et captures de test
 *.tmp
